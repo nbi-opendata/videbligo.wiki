@@ -1,1 +1,10 @@
-Welcome to the videbligo wiki!
+**Videbligo** (aus Esperanto für *Visualisierung*) ist eine interaktive, visuelle Suchmaske der auf dem Portal [daten.berlin.de](daten.berlin.de) verfügbaren Datensätze.
+
+Er besteht aus mehreren Widgets, die es erlauben, die Datensätze nach ihren Metadaten zu filtern.
+
+Ein einzelnes Widget ist mit jeweils einem Metadatum verknüpft und visualisiert seine möglichen Werte, bzw. Wertebereiche.
+
+### Siehe auch ###
+
+* [Demonstrator](http://nbi-opendata.github.io/videobligo)
+* 
