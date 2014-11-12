@@ -1,6 +1,4 @@
-### Widgets ###
-
-Unser Demonstrator besteht aus 6 Widgets. Nach ihrer Funktionsweise lassen sie sich in 2 Kategorien teilen, außerdem gibt es ein zusätzliches Widget, in dem die Suchergebnisse angezeigt werden.
+Unser Demonstrator besteht aus 6 Widgets. Nach ihrer Funktionsweise lassen sie sich in zwei Kategorien teilen, außerdem gibt es ein zusätzliches Widget, in dem die Suchergebnisse angezeigt werden.
 
 #### anklickbare Widgets ####
 
