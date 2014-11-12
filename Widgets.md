@@ -1,0 +1,1 @@
+Unser Demonstrator besteht aus 6 Widgets.
