@@ -1,4 +1,4 @@
-**Videbligo** (aus Esperanto für *Visualisierung*) ist eine interaktive, visuelle Suchmaske der auf dem Portal [daten.berlin.de](daten.berlin.de) verfügbaren Datensätze.
+**Videbligo** (aus Esperanto für *Visualisierung*) ist eine interaktive, visuelle Suchmaske der auf dem Portal [daten.berlin.de](http://daten.berlin.de) verfügbaren Datensätze.
 
 Er besteht aus mehreren Widgets, die es erlauben, die Datensätze nach ihren Metadaten zu filtern.
 
