@@ -7,5 +7,5 @@ Ein einzelnes Widget ist mit jeweils einem Metadatum verknüpft und visualisiert
 ### Siehe auch ###
 
 * [Demonstrator](http://nbi-opendata.github.io/videbligo)
-* [Systemarchitektur](/nbi-opendata/videbligo/wiki/Architecture)
+* [Systemarchitektur](/nbi-opendata/videbligo/wiki/Systemarchitektur)
 * [Beschreibung der Widgets](/nbi-opendata/videbligo/wiki/Widgets)
