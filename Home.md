@@ -6,5 +6,5 @@ Ein einzelnes Widget ist mit jeweils einem Metadatum verknüpft und visualisiert
 
 ### Siehe auch ###
 
-* [Demonstrator](http://nbi-opendata.github.io/videobligo)
+* [Demonstrator](http://nbi-opendata.github.io/videbligo)
 * 
