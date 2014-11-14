@@ -24,3 +24,4 @@ Nach der Änderung innerhalb eines Filter-Widgets werden alle anderen aktualisie
 * Geographische Granularität
 * Karte
 * Kategorien
+* Ergebnisliste
