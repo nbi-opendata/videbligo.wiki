@@ -4,9 +4,53 @@ Unser Demonstrator besteht aus 7 Widgets. Nach ihrer Funktionsweise lassen sie s
 
 In diesem Fall besteht das Widget aus allen annehmbaren Werten des jeweiligen Metadatums. Durch Anklicken eines Wertes wird er zur Auswahl hinzugefügt / von der Auswahl entfernt. 
 
+* Temporale Granularität
+
+Dieses Widget erlaubt dem Benutzer, die Datensätze nach ihrer zeitlichen Granularität zu filtern. Manche Datensätze sind nach ihrer Veröffentlichung ein Jahr gültig, manche aber betreffen nur einen Monat.
+
+<u>Mögliche Werte</u>: *5 Jahre*, *Jahr*, *Quartal*, *Monat*, *Tag*, *Stunde*, *Minute*, *Keine Angabe*
+
+* Geographische Granularität
+
+Ähnlich dem vorherigen Widget, wird hier die Möglichkeit angeboten, die Datensätze zu filtern, die den Bezirk, die Straße oder die Hausnummer betreffen.
+
+<u>Mögliche Werte</u>: *Berlin*, *Bezirk*, *Bezirksregion*, *Block*, *GPS-Koordinaten*, *Hausnummer*, *Ortsteil*, *Planungsraum*, *Wahlbezirk*, *Wahlkreis*, 
+*Wassereinzugsgebiet*, *Keine Angabe*
+
+* Karte
+
+Das Karten-Widget ist die interaktive Karte, die es dem Benutzer erlaubt, die Datensätze aus den Berliner Bezirken zu wählen.
+
+	TODO <u>Mögliche Werte</u>:
+	Macht das Sinn, alle (Unter-)Bezirke hier aufzulisten? Jeder sieht's doch auf der Karte...
+
+* Kategorien
+
+Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Somit werden nur die Datensätze angezeigt, die zu den ausgewählten Kategorien gehören.
+
+<u>Liste der Kategorien</u>: *Arbeitsmarkt*, *Bildung*, *Demographie*, *Geographie und Stadtplanung*, *Gesundheit*, *Jugend*, *Kunst und Kultur*, *Öffentliche Sicherheit*, *Öffentliche Verwaltung*, *Haushalt und Steuern*, *Protokolle und Beschlüsse*, *Sonstiges*, *Sozialleistungen*, *Sport und Erholung*, *Tourismus*, *Transport und Verkehr*, *Umwelt und Klima*, *Ver- und Entsorgung*, *Verbraucherschutz*, *Verkehr*, *Wahlen*, *Wirtschaft*, *Wohnen und Immobilien*
+
+
 ###### diagrammartige Widgets ######
 
 Hier besteht das Widget aus einem Diagramm (der Zeitachse), auf dem man mit zwei Schiebern den Bereich auswählen kann.
+
+* Letzte Änderung
+
+In diesem Widget wird die Möglichkeit angeboten, die Datensätze nach dem letzten Aktualisierungsdatum zu filtern.
+
+* Gültigkeit
+
+In den Datensätzen kann auch die Zeitperiode angegeben werden. Manchmal als ein Datum, manchmal als *vom-bis*-Intervall. Mithilfen von diesem Widget, werden alle Datensätze angezeigt, deren Gültigkeit innerhalb der gesetzten Grenzen liegt.
+
+###### Ergebnis-Widget #######
+
+Das ist das einzige Widget, das keine Aufgabe hat, auf die Datensätze Filter zu setzen, sondern die gefilterten Datensätze anzuzeigen. In der Standardansicht, ohne gesetzten Filter, werden im EW alle Datensätze angezeigt, nach der letzten Änderung sortiert.
+
+Eine Zeile des Ergebnis-Widgets repräsentiert einen Datensatz. Sie besteht aus dem Piktogramm der Kategorie des Datensatzes, dem Titel und dem letzten Änderungsdatum.
+
+Ein Klick auf die Zeile blendet die weitere Fläche ein, wo der Datensatz ausführlicher beschrieben ist und mehr Metadaten gefunden werden können.
+
 
 ### Funktionsweise ###
 
@@ -15,13 +59,3 @@ Die aktuellen Auswahlen der Widgets werden zum Filtern verwendet. Die Liste der 
 Innerhalb der anklickbaren Widgets werden die ausgewählten Werte als Vereinigung betrachtet (z.B. Suche nach Daten aus Steglitz, Spandau oder Charlottenburg), wobei von den Ergebnismengen der einzelnen Widgets wird der Schnitt erzeugt und als Gesamtergebnis angezeigt (z.B. Daten aus Steglitz oder Spandau, die jeweils die Straße oder die Hausnummer betreffen).
 
 Nach der Änderung innerhalb eines Filter-Widgets werden alle anderen aktualisiert und die aktuell (anhand der ausgewählten Filterparameter) annehmbaren Werte, bzw. Wertebereiche entsprechend angepasst.
-
-### Widgets ###
-
-* Letzte Änderung
-* Gültigkeit
-* Zeitliche Granularität 
-* Geographische Granularität
-* Karte
-* Kategorien
-* Ergebnisliste
