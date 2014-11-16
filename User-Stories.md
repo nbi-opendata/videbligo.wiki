@@ -12,5 +12,5 @@ Ein Bürger aus Lichtenberg möchte sich einen Überblick über alle Datensätze
 
 Dank **videbligo** ist es recht einfach - alles, was man tun muss, ist es auf dem [Karten-Widget](/nbi-opendata/videbligo/wiki/Widgets#karte) den entsprechenden Bezirk anklicken. Die mühsame manuelle Suche entsprechender veröffentlichenden Stellen und der Abgleich des Metadatums *geographische Granularität* (mit bisheriger Filtermaske gar nicht möglich) wird im Hintergrund erfolgen.
 
-![Ansicht des Datensatzes](/nbi-opendata/videbligo/wiki/img/geogr-abdeckung.png")
+![Ansicht des Datensatzes](/nbi-opendata/videbligo/wiki/img/geogr-abdeckung.png)
 <br/><sup>*Bestimmter Bezirk als geographische Abdeckung eines Datensatzes. In der bisherigen Ansicht nicht durchsuchbar*</sup>
