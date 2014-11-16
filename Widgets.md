@@ -12,7 +12,7 @@ Dieses Widget erlaubt dem Benutzer, die Datensätze nach ihrer zeitlichen Granul
 
 ###### Geographische Granularität ######
 
-Ähnlich dem vorherigen Widget, wird hier die Möglichkeit angeboten, die Datensätze zu filtern, die den Bezirk, die Straße oder die Hausnummer betreffen.
+Ähnlich dem vorherigen Widget, es wird hier die Möglichkeit angeboten, die Datensätze zu filtern, die den Bezirk, die Straße oder die Hausnummer betreffen.
 
 <u>Mögliche Werte</u>: *Berlin*, *Bezirk*, *Bezirksregion*, *Block*, *GPS-Koordinaten*, *Hausnummer*, *Ortsteil*, *Planungsraum*, *Wahlbezirk*, *Wahlkreis*, 
 *Wassereinzugsgebiet*, *Keine Angabe*
@@ -21,12 +21,16 @@ Dieses Widget erlaubt dem Benutzer, die Datensätze nach ihrer zeitlichen Granul
 
 Das Karten-Widget ist die interaktive Karte, die es dem Benutzer erlaubt, die Datensätze aus den Berliner Bezirken zu wählen.
 
-	TODO <u>Mögliche Werte</u>:
-	Macht das Sinn, alle (Unter-)Bezirke hier aufzulisten? Jeder sieht's doch auf der Karte...
+Die Karte ist bunt. Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der dazugehörigen Datensätze. Je mehr Datensätze zu dem Bezirk, desto mehr gesättigt seine Farbe.
+
+````
+TODO <u>Mögliche Werte</u>:
+Macht das Sinn, alle (Unter-)Bezirke hier aufzulisten? Jeder sieht's doch auf der Karte...
+````
 
 ###### Kategorien ######
 
-Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Somit werden nur die Datensätze angezeigt, die zu den ausgewählten Kategorien gehören.
+Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Es erlaubt, dass nur die Datensätze angezeigt werden, die zu den ausgewählten Kategorien gehören. 
 
 <u>Liste der Kategorien</u>: *Arbeitsmarkt*, *Bildung*, *Demographie*, *Geographie und Stadtplanung*, *Gesundheit*, *Jugend*, *Kunst und Kultur*, *Öffentliche Sicherheit*, *Öffentliche Verwaltung*, *Haushalt und Steuern*, *Protokolle und Beschlüsse*, *Sonstiges*, *Sozialleistungen*, *Sport und Erholung*, *Tourismus*, *Transport und Verkehr*, *Umwelt und Klima*, *Ver- und Entsorgung*, *Verbraucherschutz*, *Verkehr*, *Wahlen*, *Wirtschaft*, *Wohnen und Immobilien*
 
