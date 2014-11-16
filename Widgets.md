@@ -4,29 +4,33 @@ Unser Demonstrator besteht aus 7 Widgets. Nach ihrer Funktionsweise lassen sie s
 
 In diesem Fall besteht das Widget aus allen annehmbaren Werten des jeweiligen Metadatums. Durch Anklicken eines Wertes wird er zur Auswahl hinzugefügt / von der Auswahl entfernt. 
 
-###### Temporale Granularität ######
-
-Dieses Widget erlaubt dem Benutzer, die Datensätze nach ihrer zeitlichen Granularität zu filtern. Manche Datensätze sind nach ihrer Veröffentlichung ein Jahr gültig, manche aber betreffen nur einen Monat.
-
-<u>Mögliche Werte</u>: *5 Jahre*, *Jahr*, *Quartal*, *Monat*, *Tag*, *Stunde*, *Minute*, *Keine Angabe*
-
 ###### Geographische Granularität ######
 
-Ähnlich dem vorherigen Widget, es wird hier die Möglichkeit angeboten, die Datensätze zu filtern, die den Bezirk, die Straße oder die Hausnummer betreffen.
+In diesem Widget wird die Möglichkeit angeboten, die Datensätze zu filtern, die den Bezirk, die Straße oder die Hausnummer betreffen.
 
 <u>Mögliche Werte</u>: *Berlin*, *Bezirk*, *Bezirksregion*, *Block*, *GPS-Koordinaten*, *Hausnummer*, *Ortsteil*, *Planungsraum*, *Wahlbezirk*, *Wahlkreis*, 
 *Wassereinzugsgebiet*, *Keine Angabe*
+
+In diesem Widget werden die Granularitätswerte mit den Kreisen repräsentiert. Je größer der Kreis, desto mehr Datensätze haben diesen Wert. Im Startzustand sind das weiße Kreise, mit der Beschriftung darunter. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der ausgewählte Kreis bekommt eine andere Füllungsfarbe.
+
+````
+TODO: Sollen die Balsamiq mock-ups hierher?
+````
+
+###### Temporale Granularität ######
+
+Ähnlich dem vorherigen Widget, erlaub auch dieses dem Benutzer, die Datensätze nach ihrer zeitlichen Granularität zu filtern. Manche Datensätze sind nach ihrer Veröffentlichung ein Jahr gültig, manche aber betreffen nur einen Monat.
+
+<u>Mögliche Werte</u>: *5 Jahre*, *Jahr*, *Quartal*, *Monat*, *Tag*, *Stunde*, *Minute*, *Keine Angabe*
+
 
 ###### Karte ######
 
 Das Karten-Widget ist die interaktive Karte, die es dem Benutzer erlaubt, die Datensätze aus den Berliner Bezirken zu wählen.
 
-Die Karte ist bunt. Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der dazugehörigen Datensätze. Je mehr Datensätze zu dem Bezirk, desto mehr gesättigt seine Farbe.
+Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der dazugehörigen Datensätze. Je mehr Datensätze zu dem Bezirk, desto mehr gesättigt seine Farbe.
 
-````
-TODO <u>Mögliche Werte</u>:
-Macht das Sinn, alle (Unter-)Bezirke hier aufzulisten? Jeder sieht's doch auf der Karte...
-````
+Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über einem Bezirk befindet, wird sein Name sowie die Anzahl der Datensätze mittig angezeigt und zusätzlich ändert sich die Randfarbe. Der geklickte (ausgewählte) Bezirk bekommt eine andere Randfarbe, der Name und die Anzahl bleiben ebenfalls sichtbar.
 
 ###### Kategorien ######
 
