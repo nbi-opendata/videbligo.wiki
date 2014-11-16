@@ -1,4 +1,4 @@
-Auf dieser Seite befinden sich theoretische Suchszenarien. Es wird beschrieben, wie man mithilfe von [videbligo](http://nbi-opendata.github.io/videbligo) die Datensätze schneller und intuitiver filtern kann. In jeder User Story wird der Unterschied zum Filternvorgehen mithilfe der bisherigen Filtermaske deutlich gezeigt.
+Auf dieser Seite befinden sich theoretische Suchszenarien. Es wird beschrieben, wie man mithilfe von [videbligo](http://nbi-opendata.github.io/videbligo) die Datensätze schneller und intuitiver filtern kann. In jeder User Story wird der Unterschied zum Filternvorgehen mithilfe der bisherigen Maske deutlich gezeigt.
 
 ![Bisherige Filtermaske](/nbi-opendata/videbligo/wiki/img/current-filter-engine.png)
 <br/><sup>*Bisherige Filtermaske*</sup>
