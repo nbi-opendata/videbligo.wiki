@@ -1,1 +1,1 @@
-a
+Auf dieser Wikiseite können die Informationen zu der Architektur von [videbligo](http://nbi-opendata.github.io/videbligo) gefunden werden.
