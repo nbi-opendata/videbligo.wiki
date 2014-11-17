@@ -11,7 +11,7 @@ In diesem Widget wird die Möglichkeit angeboten, die Datensätze zu filtern, di
 <u>Mögliche Werte</u>: *Berlin*, *Bezirk*, *Bezirksregion*, *Block*, *GPS-Koordinaten*, *Hausnummer*, *Ortsteil*, *Planungsraum*, *Wahlbezirk*, *Wahlkreis*, 
 *Wassereinzugsgebiet*, *Keine Angabe*
 
-In diesem Widget werden die Granularitätswerte mit den Kreisen repräsentiert. Je größer der Kreis, desto mehr Datensätze haben diesen Wert. Im Startzustand sind das weiße Kreise, mit der Beschriftung darunter. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der ausgewählte Kreis bekommt eine andere Füllungsfarbe.
+Die Granularitätswerte werden mit den Kreisen repräsentiert. Je größer der Kreis, desto mehr Datensätze besitzen diesen Wert. Im Startzustand sind das weiße Kreise, mit der Beschriftung darunter. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der angeklickte und somit ausgewählte Kreis bekommt eine andere Füllungsfarbe.
 
 ````
 TODO: Sollen die Balsamiq mock-ups hierher?
@@ -19,7 +19,7 @@ TODO: Sollen die Balsamiq mock-ups hierher?
 
 ###### Temporale Granularität ######
 
-Ähnlich dem vorherigen Widget, erlaub auch dieses dem Benutzer, die Datensätze nach ihrer zeitlichen Granularität zu filtern. Manche Datensätze sind nach ihrer Veröffentlichung ein Jahr gültig, manche aber betreffen nur einen Monat.
+Ähnlich dem vorherigen Widget, erlaubt auch dieses dem Benutzer, die Datensätze nach ihrer zeitlichen Granularität zu filtern. Manche Datensätze sind nach ihrer Veröffentlichung ein Jahr gültig, manche aber betreffen nur einen Monat.
 
 <u>Mögliche Werte</u>: *5 Jahre*, *Jahr*, *Quartal*, *Monat*, *Tag*, *Stunde*, *Minute*, *Keine Angabe*
 
@@ -34,10 +34,13 @@ Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über 
 
 ###### Kategorien ######
 
-Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Es erlaubt, dass nur die Datensätze angezeigt werden, die zu den ausgewählten Kategorien gehören. 
+Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Es erlaubt, dass nur die Datensätze angezeigt werden, die zu den ausgewählten Kategorien gehören.
 
 <u>Liste der Kategorien</u>: *Arbeitsmarkt*, *Bildung*, *Demographie*, *Geographie und Stadtplanung*, *Gesundheit*, *Jugend*, *Kunst und Kultur*, *Öffentliche Sicherheit*, *Öffentliche Verwaltung*, *Haushalt und Steuern*, *Protokolle und Beschlüsse*, *Sonstiges*, *Sozialleistungen*, *Sport und Erholung*, *Tourismus*, *Transport und Verkehr*, *Umwelt und Klima*, *Ver- und Entsorgung*, *Verbraucherschutz*, *Verkehr*, *Wahlen*, *Wirtschaft*, *Wohnen und Immobilien*
 
+Im Startzustand sind nur die Piktogramme und die Anzahl der dazugehörigen Datensätze sichtbar. Sobald sich der Mauszeiger über einer Kategorie befindet, wird an entsprechender Stelle der Name der Kategorie angezeigt. Zusätzlich wird die Hintergrundfarbe des Gitterfeldes geändert. Ebenfalls haben die bereits ausgewählten Kategorien eine andere Hintergrundfarbe.
+
+Da das Gitter 4x6 groß ist und es nur 22 Kategorien gibt, dienen die zwei letzten (unten rechts) Felder als Platzhalter für den Namen der Kategorie.
 
 ##### diagrammartige Widgets #####
 
