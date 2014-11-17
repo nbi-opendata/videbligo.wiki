@@ -14,7 +14,7 @@ In diesem Widget wird die Möglichkeit angeboten, die Datensätze zu filtern, di
 Die Granularitätswerte werden mit den Kreisen repräsentiert. Je größer der Kreis, desto mehr Datensätze besitzen diesen Wert. Im Startzustand sind das weiße Kreise, mit der Beschriftung darunter. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der angeklickte und somit ausgewählte Kreis bekommt eine andere Füllungsfarbe.
 
 ````
-TODO: Sollen die Balsamiq mock-ups hierher?
+TODO: Sollen die Balsamiq mock-ups hierher? 
 ````
 
 ###### Temporale Granularität ######
