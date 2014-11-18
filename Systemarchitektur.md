@@ -1,19 +1,20 @@
 Auf dieser Wikiseite können die Informationen zu der Architektur von [videbligo](http://nbi-opendata.github.io/videbligo) gefunden werden.
-
+               
 
 Bestandteile : 1-n Widgets, 1 Core-Objekt
 
 Unsere Systemarchitektur besteht hauptsächlich aus mehreren Widget-Objekten sowie einem Core-Objekt, welches die Widget-Objekte in einer Liste verwaltet.
 Das Core-Objekt wird durch ein Singeton – Pattern realisiert.
+         
 
 Initialisierung:
 Bei der Initialiserung des Core-Objekts werden die Datensätze aus dem JSON-Format geladen und zur Verfügung gestellt.
 
 Die Widget-Objekte melden sich bei der Initialisierung bei dem Core-Objekt an und werden dann in der WidgetListe verwaltet. 
-
 Desweiteren sollen alle Widgets aktualisiert werden, sobald sich eines verändert. Diese wird realisiert durch eine change()-Methode, der Methode notify() - welches jedes Widget implementiert und eines changeEvents.
 
 Zudem wissen die Widgets zu jedem Moment, welche Datensätze sie gerade haben. 
+            
 
 Eigenschaften des Core-Objekts:
 init.json() - liefert eine Liste mit allen Datensätzen
