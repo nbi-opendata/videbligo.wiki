@@ -6,7 +6,7 @@ Auf dieser Wikiseite können die Informationen zu der Architektur von [videbligo
 **Bestandteile:** 1-n Widgets, 1 Core-Objekt
 
 Unsere Systemarchitektur besteht hauptsächlich aus mehreren _Widget-Objekten_ sowie einem _Core-Objekt_, welches die Widget-Objekte in einer Liste verwaltet.
-Das Core-Objekt wird durch ein Singeton – Pattern realisiert.
+Das Core-Objekt wird durch ein Singleton – Pattern realisiert.
                     
 
 **Initialisierung:**  
