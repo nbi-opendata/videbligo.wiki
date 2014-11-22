@@ -25,7 +25,7 @@ TODO: Sollen die Balsamiq mock-ups hierher?
 
 ![Zeitliche Granularitaet](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal.png)
 
-![Zeitliche Granularitaet Hover](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal_hover.png)
+![Zeitliche Granularitaet Hover](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal_hover.png?20141122-2104)
 
 ###### Karte ######
 
