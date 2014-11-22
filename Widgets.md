@@ -35,6 +35,8 @@ Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der da
 
 Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über einem Bezirk befindet, wird sein Name sowie die Anzahl der Datensätze mittig angezeigt und zusätzlich ändert sich die Randfarbe. Der geklickte (ausgewählte) Bezirk bekommt eine andere Randfarbe, der Name und die Anzahl bleiben ebenfalls sichtbar.
 
+![Karte](http://lb.bombenlabor.de/open-data-berlin/map_widget/map.png)
+
 ###### Kategorien ######
 
 Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Es erlaubt, dass nur die Datensätze angezeigt werden, die zu den ausgewählten Kategorien gehören.
