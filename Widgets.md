@@ -25,6 +25,8 @@ TODO: Sollen die Balsamiq mock-ups hierher?
 
 ![Zeitliche Granularitaet](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal.png)
 
+![Zeitliche Granularitaet Hover](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal_hover.png)
+
 ###### Karte ######
 
 Das Karten-Widget ist die interaktive Karte, die es dem Benutzer erlaubt, die Datensätze aus den Berliner Bezirken zu wählen.
