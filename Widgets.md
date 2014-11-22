@@ -65,6 +65,7 @@ Eine Zeile des Ergebnis-Widgets repräsentiert einen Datensatz. Sie besteht aus 
 
 Ein Klick auf die Zeile blendet die weitere Fläche ein, wo der Datensatz ausführlicher beschrieben ist und mehr Metadaten gefunden werden können.
 
+![Ergebnisliste](http://lb.bombenlabor.de/open-data-berlin/result_widget/result.png)
 
 ### Funktionsweise ###
 
