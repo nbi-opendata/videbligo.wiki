@@ -23,7 +23,7 @@ TODO: Sollen die Balsamiq mock-ups hierher?
 
 <u>Mögliche Werte</u>: *5 Jahre*, *Jahr*, *Quartal*, *Monat*, *Tag*, *Stunde*, *Minute*, *Keine Angabe*
 
-![Zeitliche Granularitaet](https://monosnap.com/image/i2FJEhCEgFoz4uS84CpMGRmv3NIGMj)
+![Zeitliche Granularitaet](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal.png)
 
 ###### Karte ######
 
