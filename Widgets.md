@@ -34,6 +34,8 @@ Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der da
 Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über einem Bezirk befindet, wird sein Name sowie die Anzahl der Datensätze mittig angezeigt und zusätzlich ändert sich die Randfarbe. Der geklickte (ausgewählte) Bezirk bekommt eine andere Randfarbe, der Name und die Anzahl bleiben ebenfalls sichtbar.
 
 ![Karte](http://lb.bombenlabor.de/open-data-berlin/map_widget/map.png)
+![Karte hover](http://lb.bombenlabor.de/open-data-berlin/map_widget/map_li_hover.png)
+![Karte selected](http://lb.bombenlabor.de/open-data-berlin/map_widget/map_li.png)
 
 ###### Kategorien ######
 
