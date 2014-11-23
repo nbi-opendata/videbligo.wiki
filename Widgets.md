@@ -54,6 +54,9 @@ Da das Gitter 4x6 groß ist und es nur 22 Kategorien gibt, dienen die zwei letzt
 
 Hier besteht das Widget aus einem Diagramm (der Zeitachse), auf dem man mit zwei Schiebern den Bereich auswählen kann.
 
+![Range](http://lb.bombenlabor.de/open-data-berlin/range_widget/range.png)
+
+
 ###### Letzte Änderung ######
 
 In diesem Widget wird die Möglichkeit angeboten, die Datensätze nach dem letzten Aktualisierungsdatum zu filtern.
