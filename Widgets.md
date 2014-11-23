@@ -47,6 +47,9 @@ Im Startzustand sind nur die Piktogramme und die Anzahl der dazugehörigen Daten
 
 Da das Gitter 4x6 groß ist und es nur 22 Kategorien gibt, dienen die zwei letzten (unten rechts) Felder als Platzhalter für den Namen der Kategorie.
 
+![Kategorie](http://lb.bombenlabor.de/open-data-berlin/category_widget/cat.png)
+![Kategorie hover&select](http://lb.bombenlabor.de/open-data-berlin/category_widget/cat_hover.png)
+
 ##### diagrammartige Widgets #####
 
 Hier besteht das Widget aus einem Diagramm (der Zeitachse), auf dem man mit zwei Schiebern den Bereich auswählen kann.
