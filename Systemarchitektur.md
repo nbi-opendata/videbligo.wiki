@@ -1,5 +1,7 @@
 Auf dieser Wikiseite können die Informationen zu der Architektur von [videbligo](http://nbi-opendata.github.io/videbligo) gefunden werden.        
 
+![UML Diagram](http://lb.bombenlabor.de/open-data-berlin/architecture.png)
+
 ## Verwendung von Dritttechnolgie
 ### AngularJs
 
