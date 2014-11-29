@@ -11,7 +11,7 @@ In diesem Widget wird die Möglichkeit angeboten, die Datensätze zu filtern, di
 <u>Mögliche Werte</u>: *Berlin*, *Bezirk*, *Bezirksregion*, *Block*, *GPS-Koordinaten*, *Hausnummer*, *Ortsteil*, *Planungsraum*, *Wahlbezirk*, *Wahlkreis*, 
 *Wassereinzugsgebiet*, *Keine Angabe*
 
-Die Granularitätswerte werden mit den Kreisen repräsentiert. Je größer der Kreis, desto mehr Datensätze besitzen diesen Wert. Im Startzustand sind das weiße Kreise, mit der Beschriftung darunter. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der angeklickte und somit ausgewählte Kreis bekommt eine andere Füllungsfarbe.
+Die Granularitätswerte werden mit den Kreisen repräsentiert. Je größer der Kreis, desto größer die Menge der Datensätze mit diesem Wert. Im Startzustand sind die Kreise weiß, mit der Beschriftung darunter/daneben. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der angeklickte und somit ausgewählte Kreis bekommt eine andere Füllungsfarbe.
 
 ![Raeumliche Granularitaet](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/spacial.png?1)
 
