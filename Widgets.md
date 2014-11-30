@@ -13,7 +13,7 @@ In diesem Widget wird die Möglichkeit angeboten, die Datensätze zu filtern, di
 
 Die Granularitätswerte werden mit den Kreisen repräsentiert. Je größer der Kreis, desto größer die Menge der Datensätze mit diesem Wert. Im Startzustand sind die Kreise weiß, mit der Beschriftung darunter/daneben. Der Mauszeiger über einem Wert verursacht, dass mittig im Kreis die Anzahl der Datensätze angezeigt und die Randfarbe geändert wird. Der angeklickte und somit ausgewählte Kreis bekommt eine andere Füllungsfarbe.
 
-![Raeumliche Granularitaet](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/spacial.png?1)
+![Raeumliche Granularitaet](https://nbi-opendata.github.io/milestone-presentation-I/images/granularity.png)
 
 ###### Temporale Granularität ######
 
@@ -21,9 +21,7 @@ Die Granularitätswerte werden mit den Kreisen repräsentiert. Je größer der K
 
 <u>Mögliche Werte</u>: *5 Jahre*, *Jahr*, *Quartal*, *Monat*, *Tag*, *Stunde*, *Minute*, *Keine Angabe*
 
-![Zeitliche Granularitaet](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal.png)
-
-![Zeitliche Granularitaet Hover](http://lb.bombenlabor.de/open-data-berlin/granularity_widget/temporal_hover.png?20141122-2104)
+![Zeitliche Granularitaet](https://nbi-opendata.github.io/milestone-presentation-I/images/granularity_2.png)
 
 ###### Karte ######
 
@@ -33,9 +31,9 @@ Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der da
 
 Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über einem Bezirk befindet, wird sein Name sowie die Anzahl der Datensätze mittig angezeigt und zusätzlich ändert sich die Randfarbe. Der geklickte (ausgewählte) Bezirk bekommt eine andere Randfarbe, der Name und die Anzahl bleiben ebenfalls sichtbar.
 
-![Karte](http://lb.bombenlabor.de/open-data-berlin/map_widget/map.png)
-![Karte hover](http://lb.bombenlabor.de/open-data-berlin/map_widget/map_li_hover.png)
-![Karte selected](http://lb.bombenlabor.de/open-data-berlin/map_widget/map_li.png)
+![Karte](https://nbi-opendata.github.io/milestone-presentation-I/images/map1.png)
+![Karte hover](https://nbi-opendata.github.io/milestone-presentation-I/images/map2.png)
+![Karte selected](https://nbi-opendata.github.io/milestone-presentation-I/images/map3.png)
 
 ###### Kategorien ######
 
@@ -47,14 +45,14 @@ Im Startzustand sind nur die Piktogramme und die Anzahl der dazugehörigen Daten
 
 Da das Gitter 4x6 groß ist und es nur 22 Kategorien gibt, dienen die zwei letzten (unten rechts) Felder als Platzhalter für den Namen der Kategorie.
 
-![Kategorie](http://lb.bombenlabor.de/open-data-berlin/category_widget/cat.png)
-![Kategorie hover&select](http://lb.bombenlabor.de/open-data-berlin/category_widget/cat_hover.png)
+![Kategorie](https://nbi-opendata.github.io/milestone-presentation-I/images/category1.png)
+![Kategorie hover&select](https://nbi-opendata.github.io/milestone-presentation-I/images/category2.png)
 
 ##### diagrammartige Widgets #####
 
 Hier besteht das Widget aus einem Diagramm (der Zeitachse), auf dem man mit zwei Schiebern den Bereich auswählen kann.
 
-![Range](http://lb.bombenlabor.de/open-data-berlin/range_widget/range.png)
+![Range](https://nbi-opendata.github.io/milestone-presentation-I/images/diagram.png)
 
 
 ###### Letzte Änderung ######
