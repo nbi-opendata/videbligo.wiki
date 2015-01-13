@@ -29,7 +29,7 @@ Das Karten-Widget ist die interaktive Karte, die es dem Benutzer erlaubt, die Da
 
 Die Intensitäten der Farben einzelner Bezirke repräsentieren die Anzahl der dazugehörigen Datensätze. Je mehr Datensätze zu dem Bezirk, desto mehr gesättigt seine Farbe.
 
-Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über einem Bezirk befindet, wird sein Name sowie die Anzahl der Datensätze mittig angezeigt und zusätzlich ändert sich die Randfarbe. Der geklickte (ausgewählte) Bezirk bekommt eine andere Randfarbe, der Name und die Anzahl bleiben ebenfalls sichtbar.
+Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über einem Bezirk befindet, wird sein Name sowie die Anzahl der Datensätze unter die Karte angezeigt und zusätzlich ändert sich die Randfarbe. Der geklickte (ausgewählte) Bezirk bekommt eine andere Farbe, der Name und die Anzahl bleiben ebenfalls sichtbar.
 
 ![Karte](https://nbi-opendata.github.io/milestone-presentation-I/images/map1.png)
 ![Karte hover](https://nbi-opendata.github.io/milestone-presentation-I/images/map2.png)
@@ -41,9 +41,9 @@ Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelne
 
 <u>Liste der Kategorien</u>: *Arbeitsmarkt*, *Bildung*, *Demographie*, *Geographie und Stadtplanung*, *Gesundheit*, *Jugend*, *Kunst und Kultur*, *Öffentliche Sicherheit*, *Öffentliche Verwaltung*, *Haushalt und Steuern*, *Protokolle und Beschlüsse*, *Sonstiges*, *Sozialleistungen*, *Sport und Erholung*, *Tourismus*, *Transport und Verkehr*, *Umwelt und Klima*, *Ver- und Entsorgung*, *Verbraucherschutz*, *Verkehr*, *Wahlen*, *Wirtschaft*, *Wohnen und Immobilien*
 
-Im Startzustand sind nur die Piktogramme und die Anzahl der dazugehörigen Datensätze sichtbar. Sobald sich der Mauszeiger über einer Kategorie befindet, wird an entsprechender Stelle der Name der Kategorie angezeigt. Zusätzlich wird die Hintergrundfarbe des Gitterfeldes geändert. Ebenfalls haben die bereits ausgewählten Kategorien eine andere Hintergrundfarbe.
+Im Startzustand sind nur die Piktogramme und die Anzahl der dazugehörigen Datensätze sichtbar. Sobald sich der Mauszeiger über einer Kategorie befindet, wird an entsprechender Stelle der Name der Kategorie angezeigt. Zusätzlich wird die Farbe des Gitterfeldes geändert. Ebenfalls haben die bereits ausgewählten Kategorien eine andere Farbe.
 
-Da das Gitter 4x6 groß ist und es nur 22 Kategorien gibt, dienen die zwei letzten (unten rechts) Felder als Platzhalter für den Namen der Kategorie.
+Das Gitter ist 4x6 groß  und es hat 20 Kategorien .Außerdem kommt der Namen und die Anzahl der Kategorie unter das Gitter .
 
 ![Kategorie](https://nbi-opendata.github.io/milestone-presentation-I/images/category1.png)
 ![Kategorie hover&select](https://nbi-opendata.github.io/milestone-presentation-I/images/category2.png)
