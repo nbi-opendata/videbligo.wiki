@@ -35,7 +35,7 @@ Im Startzustand ist die Karte nicht beschriftet. Wenn sich der Mauszeiger über 
 ![Karte hover](https://nbi-opendata.github.io/milestone-presentation-I/images/map2.png)
 ![Karte selected](https://nbi-opendata.github.io/milestone-presentation-I/images/map3.png)
 
-###### Kategorien ######
+###### [Kategorien](https://github.com/nbi-opendata/videbligo/wiki/Kategorie-Widget) ######
 
 Das vierte anklickbare Widget ist ein Gitter bestehend aus Piktogrammen einzelner Kategorien. Es erlaubt, dass nur die Datensätze angezeigt werden, die zu den ausgewählten Kategorien gehören.
 
