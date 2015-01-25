@@ -1,0 +1,1 @@
+Das Such-Widget wird mittels `<search></search>` eingebunden.
