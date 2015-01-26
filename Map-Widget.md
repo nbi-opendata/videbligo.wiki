@@ -1,7 +1,7 @@
 Das Karte-Widget kann mit `<map></map>` auf der Seite eingebunden werden.
 
 Die Farbe des Bezirks kann über die Variablen 
-`@district-beziek-hover, 
+`@district-bezirk-hover, 
 @district-bezirk-selected, 
 @district-bezirk-selected-hover, 
 @district-border-selected,
