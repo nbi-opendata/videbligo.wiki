@@ -3,7 +3,7 @@ Ergebnisse des Usability-testings.
 
 ### Widgets
 * Kategorie: sehr klar.
-* Map: auch sehr klar.
+* Map: Der Tipp, um Berlin zu wählen ist nicht intuitiv. Sonst ist die Benutzung dieses Widgets klar.
 * Granularität: Bedeutung nicht klar.
 * Zeit und letzte Änderung Graphen: Benutzung nicht klar.
 Meisten klicken einfach auf einen Balken.
