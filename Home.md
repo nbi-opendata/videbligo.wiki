@@ -11,9 +11,8 @@ Ein einzelnes Widget ist mit jeweils einem Metadatum verknüpft und visualisiert
 1. [Kategorie](/nbi-opendata/videbligo/wiki/Kategorie-Widget)
 2. [Ergebnisliste](/nbi-opendata/videbligo/wiki/Result-Widget)
 3. [Karte](/nbi-opendata/videbligo/wiki/Map-Widget)
-4. [Letzte Änderung](/nbi-opendata/videbligo/wiki/LastModification-Widget)
-5. [Zeitliche Abdeckung](/nbi-opendata/videbligo/wiki/Date-Widget)
-6. [Geographische Granularität](/nbi-opendata/videbligo/wiki/GeoGranularity-Widget)
-7. [Zeitliche Granularität](/nbi-opendata/videbligo/wiki/TimeGranularity-Widget)
-8. [Suche](/nbi-opendata/videbligo/wiki/Search-Widget)
+4. [Letzte Änderung und Zeitliche Abdeckung](nbi-opendata/videbligo/wiki/LastModification-und-zeitliche-Abdeckung-(Diagramm-Widgets))
+5. [Geographische Granularität](/nbi-opendata/videbligo/wiki/GeoGranularity-Widget)
+6. [Zeitliche Granularität](/nbi-opendata/videbligo/wiki/TimeGranularity-Widget)
+7. [Suche](/nbi-opendata/videbligo/wiki/Search-Widget)
 
