@@ -1,12 +1,14 @@
-Das Widget der letzten Änderung eines Datensatzes ist in der `index.html` folgendermaßen konfigurierbar:
+Die zwei diagrammartige Widgets (die letzte Änderung eines Datensatzes und seine Gültigkeit) sind in der `index.html` folgendermaßen konfigurierbar:
 
 ````
-<lastmodification
+<widget-name
     data-chart_width="<breite in px>"
     data-chart_height="<hoehe in px>"
     data-show_zoom_chart="<true/false>">
-</lastmodification>
+</widget-name>
 ````
+
+wobei `widget-name` Platzhalter entweder `lastmodification` oder `date` sein kann.
 
 Der Parameter `data-show_zoom_chart` stellt ein, ob ein kleinerer Diagramm, der als zoom-Regler für den oberen Hauptdiagramm dient, vorhanden sein soll. Defaultwert hier ist `true`. Dabei wird zwischen Groß- und Kleinschreibung nicht unterschieden (also sowohl `true`, `True` als auch `TRUE` wirken genauso).
 
