@@ -1,4 +1,4 @@
-Die zwei diagrammartige Widgets (die letzte Änderung eines Datensatzes und seine Gültigkeit) sind in der `index.html` folgendermaßen konfigurierbar:
+Die zwei diagrammartigen Widgets (die letzte Änderung eines Datensatzes und seine Gültigkeit) sind in der `index.html` folgendermaßen konfigurierbar:
 
 ````
 <widget-name
@@ -8,8 +8,8 @@ Die zwei diagrammartige Widgets (die letzte Änderung eines Datensatzes und sein
 </widget-name>
 ````
 
-wobei der `widget-name`-Platzhalter entweder `lastmodification` oder `date` sein kann.
+Wobei der `widget-name`-Platzhalter entweder `lastmodification` oder `date` sein kann.
 
-Der Parameter `data-show_zoom_chart` stellt ein, ob ein kleinerer Diagramm, der als zoom-Regler für den oberen Hauptdiagramm dient, vorhanden sein soll. Defaultwert hier ist `true`. Dabei wird zwischen Groß- und Kleinschreibung nicht unterschieden (also sowohl `true`, `True` als auch `TRUE` wirken genauso).
+Der Parameter `data-show_zoom_chart` stellt ein, ob ein kleineres Diagramm, welches als zoom-Regler für das obere Hauptdiagramm dient, vorhanden sein soll. Defaultwert hier ist `true`.Die Parameter sind nicht casesensitive (also sowohl `true`, `True` als auch `TRUE`werden erkannt).
 
-Die Parameter `data-chart_width` und `data-chart_height` definieren entsprechend die Breite der Diagramme (des oberen und ggf. des kleineren, zoom Diagramms) und die Höhe des oberen Diagramms. Die Defaultwerte sind `500` für die Breite und `170` für die Höhe.
+Die Parameter `data-chart_width` und `data-chart_height` definieren entsprechend die Breite der Diagramme (des oberen und ggf. des unteren Zoomdiagramms) und die Höhe des oberen Hauptdiagramms. Die Defaultwerte sind `500` für die Breite und `170` für die Höhe.
