@@ -8,7 +8,7 @@ Die zwei diagrammartige Widgets (die letzte Änderung eines Datensatzes und sein
 </widget-name>
 ````
 
-wobei `widget-name` Platzhalter entweder `lastmodification` oder `date` sein kann.
+wobei der `widget-name`-Platzhalter entweder `lastmodification` oder `date` sein kann.
 
 Der Parameter `data-show_zoom_chart` stellt ein, ob ein kleinerer Diagramm, der als zoom-Regler für den oberen Hauptdiagramm dient, vorhanden sein soll. Defaultwert hier ist `true`. Dabei wird zwischen Groß- und Kleinschreibung nicht unterschieden (also sowohl `true`, `True` als auch `TRUE` wirken genauso).
 
