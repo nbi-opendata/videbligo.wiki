@@ -8,7 +8,7 @@ Ergebnisse des Usability-testings.
 * Zeit und letzte Änderung Graphen: Benutzung nicht klar.
 Meisten klicken einfach auf einen Balken.
 
-### Zusammenfassung des Usability-tests 
+### Zusammenfassung des ersten Usability-tests 
 * Meisten haben einfach zu viele Sachen geklickt und damit die Suche zu sehr begrenzt: keine Ergebnisse waren mehr zu finden und sie begriffen nicht warum.
 * Sobald die Einzelheiten erklärt werden, ist aber alles klar. Die Entdeckung kann nur ein bisschen problematisch sein.
 * Die Charts (Balkendiagramme) waren unklar, da alle glaubten, dass sie nur statistische Daten über die Resultate zeigten und dass man nicht darauf klicken könne.
