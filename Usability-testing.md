@@ -25,6 +25,7 @@ Das Problem beim Balkengraphen bestand immer noch, keiner der Teilnehmer wusste,
 * Die Karte war auch klar .
 * Das Zeit- und das geographische Widget waren für zwei der Teilnehmer nicht bemerkbar. Zwei der Teilnehmer haben nicht bemerkt, dass bei Anklicken der Pfeile mehr Daten er- scheinen.
 Der Name der Kategorie erscheint zu spät nach dem Anklicken. Wenn man schnell hinter- einander auf mehrere Kategorien klickt, sieht man überhaupt keine Beschriftung mit dem Namen der Kategorie .
+
 ### Verbesserungsvorschläge :
 * kürzeres Demo-Video
 * Zwei oder drei Zeilen als Erklärung des Zwecks des Widgets am Seitenanfang.
