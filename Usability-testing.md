@@ -1,6 +1,6 @@
-Ergebnisse des Usability-testings.
 
-Usability-Tests beziehen sich auf die Bewertung eines Produkts oder einer Dienstleistung durch Tests mit repräsentativen Nutzern.
+
+Usability-Tests beziehen sich auf die Bewertung eines Produkts oder einer Dienstleistung durch Tests mit repräsentativen Nutzern.Hier repräsentieren wir die Ergebnisse des Usability-testings unseres Projekts .
 
 ### Widgets
 * Kategorie: sehr klar.
