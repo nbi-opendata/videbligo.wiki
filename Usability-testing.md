@@ -1,5 +1,6 @@
 Ergebnisse des Usability-testings.
 
+Usability-Tests beziehen sich auf die Bewertung eines Produkts oder einer Dienstleistung durch Tests mit repräsentativen Nutzern.
 
 ### Widgets
 * Kategorie: sehr klar.
