@@ -13,3 +13,8 @@ Wobei der `widget-name`-Platzhalter entweder `lastmodification` oder `date` sein
 Der Parameter `data-show_zoom_chart` stellt ein, ob ein kleineres Diagramm, welches als zoom-Regler für das obere Hauptdiagramm dient, vorhanden sein soll. Defaultwert hier ist `true`.Die Parameter sind nicht casesensitive (also sowohl `true`, `True` als auch `TRUE`werden erkannt).
 
 Die Parameter `data-chart_width` und `data-chart_height` definieren entsprechend die Breite der Diagramme (des oberen und ggf. des unteren Zoomdiagramms) und die Höhe des oberen Hauptdiagramms. Die Defaultwerte sind `500` für die Breite und `170` für die Höhe.
+
+Darüber hinaus ist es möglich, die Diagramme ohne y-Achsen zu rendern. Die dafür nötigen booleschen Variablen sind in `variables.less` zu finden:
+
+* `@hide-time-y-axis`: wenn auf `true` gesetzt, wird die y-Achse der zeitlichen Abdeckung versteckt
+* `@hide-lastMod-y-axis`: wenn auf `true` gesetzt, wird die y-Achse der letzten Änderung versteckt
